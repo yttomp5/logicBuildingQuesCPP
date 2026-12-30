@@ -10,22 +10,22 @@ double b;
 double c;
 double d;
 
-std::cout<<"Enter the first number:";
+std::cout<<"Enter the first Side:";
 std::cin>>a;
-a = pow(a,2);
+//a = pow(a,2);
 
 //std::cout<<a<<'\n';
 
-std::cout<<"Enter the second number:";
+std::cout<<"Enter the second Side:";
 std::cin>>b;
-b = pow(b,2);
+//b = pow(b,2);
 
 //std::cout<<b<<'\n';
 
-d = a + b;
+//d = a + b;
+ c = sqrt(pow(a,2)+pow(b,2));
 
-c = sqrt(d);
-std::cout<<"Hypotenuse calculator is :"<<c<<'\n';
+std::cout<<"(Hypotenuse calculator) Side C is :"<<c<<'\n';
 
 
 
